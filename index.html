@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10243a">
+  <meta name="description" content="Voltora Electricals supplies quality electrical materials, lighting, cables, switches, sockets and power solutions. Contact us for product enquiries and quotations.">
+  <meta name="google-site-verification" content="UyWf5iSUtuzYzZSRsZL9m7mZ_b-lgoYzT9pw0Cd56Dk">
+  <title>Voltora Electricals | Electrical Supplies & Power Solutions</title>
+  <style>
+    :root{--navy:#10243a;--navy2:#183653;--gold:#f5b82e;--ink:#172536;--muted:#64748b;--paper:#f5f7fa;--white:#fff;--line:#e5eaf0;--green:#14805e}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+    .topbar{background:#0a1929;color:#d9e3ee;font-size:13px;padding:8px 0}.topbar .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 5px 20px #07182a22}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-size:20px;font-weight:800;letter-spacing:.2px}.logo{width:42px;height:42px;border-radius:12px;background:var(--gold);display:grid;place-items:center;color:var(--navy);font-size:23px;font-weight:900}
+    .navlinks{display:flex;align-items:center;gap:25px;font-size:14px;color:#e4edf6}.navlinks a:hover{color:var(--gold)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:8px;padding:12px 18px;font-weight:700;background:var(--gold);color:#14263a;border:0}
+    .menu{display:none;background:none;border:1px solid #ffffff55;color:white;border-radius:7px;padding:8px 11px;font-size:20px}
+    .hero{background:radial-gradient(circle at 80% 20%,#285276 0,transparent 33%),linear-gradient(115deg,#10243a 0%,#183653 65%,#214969 100%);color:#fff;padding:88px 0 82px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:50px}.eyebrow{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:12px}.hero h1{font-size:clamp(38px,5vw,61px);line-height:1.08;margin:15px 0 20px;max-width:690px}.hero p{color:#d7e2ed;max-width:590px;font-size:17px;margin:0 0 28px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn-outline{border:1px solid #ffffff77;color:#fff;border-radius:8px;padding:11px 18px;font-weight:700}.hero-card{background:#ffffff12;border:1px solid #ffffff28;border-radius:22px;padding:25px;backdrop-filter:blur(6px)}.hero-card h3{margin:0 0 18px;font-size:18px}.hero-items{display:grid;grid-template-columns:1fr 1fr;gap:12px}.hero-item{background:#ffffff12;border-radius:13px;padding:17px}.hero-item span{font-size:25px}.hero-item strong{display:block;margin-top:8px;font-size:14px}.hero-item small{color:#d5e0ea}
+    .trust{background:#fff;border-bottom:1px solid var(--line)}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:23px 0}.trust-item{display:flex;align-items:center;gap:12px}.trust-icon{width:40px;height:40px;border-radius:50%;background:#fff5d9;color:#946400;display:grid;place-items:center;font-size:19px}.trust-item strong{display:block;font-size:14px}.trust-item small{color:var(--muted)}
+    section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.section-head .eyebrow{color:#b27a00}.section-head h2{font-size:clamp(28px,3vw,39px);line-height:1.2;margin:9px 0 12px;color:var(--navy)}.section-head p{color:var(--muted);margin:0}
+    .categories{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.category{border:1px solid var(--line);border-radius:15px;padding:24px 20px;background:#fff;transition:.2s}.category:hover{transform:translateY(-4px);box-shadow:0 12px 30px #10243a12;border-color:#f0c65f}.cat-icon{width:52px;height:52px;border-radius:14px;background:#fff5d9;display:grid;place-items:center;font-size:27px}.category h3{margin:15px 0 5px;font-size:17px;color:var(--navy)}.category p{margin:0;color:var(--muted);font-size:13px}
+    .products{background:var(--paper)}.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.product{background:#fff;border:1px solid var(--line);border-radius:15px;overflow:hidden}.product-art{height:175px;display:grid;place-items:center;background:linear-gradient(135deg,#eaf0f5,#f8fafc);font-size:66px}.product-info{padding:19px}.product-info h3{margin:0 0 7px;color:var(--navy);font-size:17px}.product-info p{margin:0 0 14px;color:var(--muted);font-size:13px}.tag{display:inline-block;background:#eaf7f2;color:var(--green);font-size:11px;font-weight:800;padding:5px 9px;border-radius:30px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-panel{background:var(--navy);color:#fff;border-radius:20px;padding:34px}.about-panel .big{font-size:45px;font-weight:900;color:var(--gold);line-height:1}.about-panel p{color:#d5e0ea}.about-copy h2{font-size:36px;line-height:1.2;color:var(--navy);margin:10px 0 16px}.about-copy p{color:var(--muted)}.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.checks span{font-size:14px;font-weight:700}.checks span:before{content:"✓";color:var(--green);font-weight:900;margin-right:8px}
+    .contact{background:#f5f7fa}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px}.contact-card,.contact-form{background:#fff;border:1px solid var(--line);border-radius:16px;padding:27px}.contact-card h3,.contact-form h3{margin:0 0 16px;color:var(--navy)}.detail{padding:13px 0;border-bottom:1px solid var(--line)}.detail:last-child{border:0}.detail small{display:block;color:var(--muted);font-size:12px}.detail strong{font-size:14px;overflow-wrap:anywhere}.contact-form p{color:var(--muted);font-size:14px}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}input,textarea{width:100%;padding:13px;border:1px solid #dce3ea;border-radius:8px;font:inherit;margin:6px 0 12px;background:#fff}textarea{min-height:115px;resize:vertical}label{font-size:13px;font-weight:700;color:#34465a}.contact-form button{cursor:pointer;width:100%;font:inherit}
+    footer{background:#0a1929;color:#d6e0ea;padding:38px 0 20px}.footer-top{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap;padding-bottom:25px}.footer-brand{max-width:380px}.footer-brand p{color:#9fb0c1;font-size:13px}.footer-links{display:flex;gap:20px;flex-wrap:wrap;font-size:13px}.footer-links a:hover{color:var(--gold)}.copyright{border-top:1px solid #ffffff20;padding-top:17px;color:#91a3b5;font-size:12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+    .notice{font-size:12px;color:#7b8794;margin-top:10px}
+    @media(max-width:850px){.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:65px 0}.categories{grid-template-columns:repeat(2,1fr)}.product-grid{grid-template-columns:repeat(2,1fr)}.navlinks{display:none;position:absolute;left:0;right:0;top:76px;background:var(--navy);padding:18px 4%;flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}.nav-cta{display:none}}
+    @media(max-width:560px){.topbar .wrap{justify-content:center;text-align:center}.hero{padding:52px 0}.hero-items{gap:8px}.hero-item{padding:13px}.trust-grid{grid-template-columns:1fr;gap:13px}.categories,.product-grid{grid-template-columns:1fr 1fr;gap:10px}.category{padding:16px 13px}.product-art{height:130px;font-size:50px}.product-info{padding:13px}.product-info h3{font-size:14px}.product-info p{font-size:12px}.about-panel{padding:25px}.checks{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}section{padding:57px 0}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap"><span>Reliable electrical supplies for homes, businesses & projects</span><span>Serving customers across Nigeria</span></div></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Voltora Electricals home"><span class="logo">ϟ</span><span>VOLTORA <span style="color:var(--gold)">ELECTRICALS</span></span></a>
+      <nav class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#products">Products</a><a href="#about">About Us</a><a href="#contact">Contact</a><a href="privacy.html">Privacy Policy</a></nav>
+      <a class="nav-cta" href="#contact">Request a Quote</a><button class="menu" id="menuBtn" aria-label="Open navigation">☰</button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div><div class="eyebrow">Powering homes. Supporting businesses.</div><h1>Quality electrical supplies you can count on.</h1><p>Find dependable electrical materials, lighting products and power accessories for everyday repairs, installations and major projects.</p><div class="hero-actions"><a class="btn" href="#products">Explore Products</a><a class="btn-outline" href="#contact">Talk to Our Team</a></div></div>
+        <div class="hero-card"><h3>Electrical essentials, all in one place</h3><div class="hero-items"><div class="hero-item"><span>💡</span><strong>Lighting</strong><small>LEDs, fittings & bulbs</small></div><div class="hero-item"><span>🔌</span><strong>Wiring & Cables</strong><small>Cables and accessories</small></div><div class="hero-item"><span>⚡</span><strong>Power Solutions</strong><small>Protection & control</small></div><div class="hero-item"><span>🧰</span><strong>Installation</strong><small>Tools and fittings</small></div></div></div>
+      </div>
+    </section>
+    <div class="trust"><div class="wrap trust-grid"><div class="trust-item"><span class="trust-icon">✓</span><div><strong>Quality-focused products</strong><small>Selected for dependable use</small></div></div><div class="trust-item"><span class="trust-icon">◇</span><div><strong>Helpful customer support</strong><small>Assistance with product enquiries</small></div></div><div class="trust-item"><span class="trust-icon">↗</span><div><strong>For projects of every size</strong><small>Home, commercial and trade needs</small></div></div></div></div>
+    <section id="products"><div class="wrap"><div class="section-head"><div class="eyebrow">What we supply</div><h2>Electrical products for every project</h2><p>Browse our key product categories. Contact us to confirm availability, specifications and current prices.</p></div>
+      <div class="categories">
+        <article class="category"><div class="cat-icon">💡</div><h3>Lighting & Bulbs</h3><p>LED bulbs, panels, floodlights and lighting accessories.</p></article>
+        <article class="category"><div class="cat-icon">🔌</div><h3>Cables & Wiring</h3><p>Electrical cables, conduits, trunking and wiring accessories.</p></article>
+        <article class="category"><div class="cat-icon">🎛️</div><h3>Switches & Sockets</h3><p>Switches, sockets, distribution boards and fittings.</p></article>
+        <article class="category"><div class="cat-icon">🔋</div><h3>Power & Protection</h3><p>Inverters, batteries, breakers, surge protection and more.</p></article>
+      </div>
+    </div></section>
+    <section class="products"><div class="wrap"><div class="section-head"><div class="eyebrow">Popular categories</div><h2>Find the right electrical essentials</h2><p>These are examples of the product ranges we can help you enquire about.</p></div>
+      <div class="product-grid">
+        <article class="product"><div class="product-art">💡</div><div class="product-info"><h3>LED Lighting</h3><p>Energy-efficient lighting options for indoor and outdoor spaces.</p><span class="tag">Lighting</span></div></article>
+        <article class="product"><div class="product-art">〰️</div><div class="product-info"><h3>Electrical Cables</h3><p>Wiring solutions for residential, commercial and project applications.</p><span class="tag">Cables & Wiring</span></div></article>
+        <article class="product"><div class="product-art">🔌</div><div class="product-info"><h3>Switches & Sockets</h3><p>Everyday electrical fittings for new installations and replacements.</p><span class="tag">Accessories</span></div></article>
+        <article class="product"><div class="product-art">🔋</div><div class="product-info"><h3>Inverters & Batteries</h3><p>Ask us about backup power products and compatible accessories.</p><span class="tag">Power</span></div></article>
+        <article class="product"><div class="product-art">⚙️</div><div class="product-info"><h3>Breakers & Protection</h3><p>Electrical protection and control components for installations.</p><span class="tag">Safety & Control</span></div></article>
+        <article class="product"><div class="product-art">🧰</div><div class="product-info"><h3>Tools & Accessories</h3><p>Useful tools and installation accessories for electrical work.</p><span class="tag">Tools</span></div></article>
+      </div>
+    </div></section>
+    <section id="about"><div class="wrap about-grid"><div class="about-panel"><div class="big">ϟ</div><h3>Practical solutions. Dependable service.</h3><p>Our goal is to make sourcing electrical materials straightforward, with clear product information and responsive customer service.</p></div><div class="about-copy"><div class="eyebrow">About Voltora</div><h2>Your electrical supplies partner</h2><p>Voltora Electricals is an electrical supplies shop serving individuals, technicians, contractors and organisations. We help customers enquire about products for maintenance, installations, renovations and new projects.</p><p>Whether you need a single replacement item or supplies for a larger job, contact our team with your requirements and we will help you with the next steps.</p><div class="checks"><span>Customer-focused service</span><span>Product enquiries welcome</span><span>Residential & commercial</span><span>Project supply enquiries</span></div></div></div></section>
+    <section class="contact" id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Get in touch</div><h2>How can we help with your project?</h2><p>Contact us for product enquiries, availability, quotations and business information.</p></div>
+      <div class="contact-grid"><div class="contact-card"><h3>Business contact details</h3><div class="detail"><small>Business name</small><strong>Voltora Electricals</strong></div><div class="detail"><small>Phone / WhatsApp</small><strong>+234 000 000 0000 — REPLACE THIS</strong></div><div class="detail"><small>Email</small><strong>yourbusiness@example.com — REPLACE THIS</strong></div><div class="detail"><small>Shop address</small><strong>Add your full shop address, city and state</strong></div><div class="detail"><small>Business hours</small><strong>Add your actual opening days and hours</strong></div></div>
+        <form class="contact-form" id="enquiryForm"><h3>Send a product enquiry</h3><p>Complete the details below. Your email app will open with your enquiry ready to send.</p><div class="form-row"><div><label for="name">Your name</label><input id="name" required placeholder="Full name"></div><div><label for="phone">Phone number</label><input id="phone" required placeholder="Your phone number"></div></div><label for="email">Email address</label><input id="email" type="email" placeholder="you@example.com"><label for="message">How can we help?</label><textarea id="message" required placeholder="Tell us which products or services you need"></textarea><button class="btn" type="submit">Prepare Enquiry</button><div class="notice">This form opens your email application; it does not send or store information on this website.</div></form>
+      </div>
+    </div></section>
+  </main>
+  <footer><div class="wrap"><div class="footer-top"><div class="footer-brand"><a class="brand" href="#home"><span class="logo">ϟ</span><span>VOLTORA <span style="color:var(--gold)">ELECTRICALS</span></span></a><p>Electrical materials, lighting products and power accessories for homes, businesses and projects.</p></div><div class="footer-links"><a href="#home">Home</a><a href="#products">Products</a><a href="#about">About</a><a href="#contact">Contact</a><a href="privacy.html">Privacy Policy</a></div></div><div class="copyright"><span>© <span id="year"></span> Voltora Electricals. All rights reserved.</span><span>Website information should be kept accurate and up to date.</span></div></div></footer>
+  <script>
+    const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navlinks');
+    menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('enquiryForm').addEventListener('submit',e=>{
+      e.preventDefault();
+      const businessEmail='yourbusiness@example.com'; // Replace with your real business email.
+      const subject=encodeURIComponent('Product enquiry - Voltora Electricals');
+      const body=encodeURIComponent('Name: '+document.getElementById('name').value+'\nPhone: '+document.getElementById('phone').value+'\nEmail: '+document.getElementById('email').value+'\n\nEnquiry:\n'+document.getElementById('message').value);
+      window.location.href='mailto:'+businessEmail+'?subject='+subject+'&body='+body;
+    });
+  </script>
+</body>
+</html>
